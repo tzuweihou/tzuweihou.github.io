@@ -1,1 +1,107 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="https://tzuweihou.github.io/CueTap/"><link rel="icon" href="cuetap-icon.png"><title>CueTap｜看影片，學語言</title><meta name="description" content="CueTap 雙語字幕與 AI 語境學習擴充功能。"><style>*{box-sizing:border-box}body{margin:0;background:#0d1320;color:#f5f7fb;font-family:system-ui,sans-serif}main{max-width:1000px;margin:auto;padding:48px 24px}nav{display:flex;align-items:center;justify-content:space-between}nav img{width:44px;vertical-align:middle;margin-right:12px}a{color:#b9d7ff}nav a{color:#dee8fa}section{padding:90px 0 50px}.eyebrow{color:#8cc6ff;letter-spacing:.12em}h1{font-size:clamp(38px,7vw,70px);line-height:1.15;margin:20px 0}.lead{font-size:20px;color:#c6d1df;line-height:1.8;max-width:700px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin:32px 0}.buttons a{padding:14px 22px;border-radius:12px;background:#d6edff;color:#13243a;text-decoration:none;font-weight:700}.buttons a.secondary{background:#24344a;color:#eef6ff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{padding:24px;border:1px solid #32435a;border-radius:20px;background:#172232}.card p{color:#becddd;line-height:1.7}footer{border-top:1px solid #314158;padding:25px 0;color:#aebed0}footer a{margin-right:20px}</style></head><body><main><nav><strong><img src="cuetap-icon.png" alt="">CueTap</strong><a href="/VibeEnglish/">Vibe English ↗</a></nav><section><div class="eyebrow">雙語字幕 · 語境學習</div><h1>看喜歡的影片，<br>學會真實語言。</h1><p class="lead">CueTap 讓雙語字幕、單字查詢與句子解析陪你一起看影片，把每一段對話變成學習機會。</p><div class="buttons"><a href="https://github.com/tzuweihou/cuetap-extension">了解 CueTap</a><a class="secondary" href="https://github.com/tzuweihou/cuetap-extension/releases">查看版本</a></div></section><div class="grid"><article class="card"><h2>雙語字幕</h2><p>觀看 YouTube 與支援的影音網站，也可以匯入字幕。</p></article><article class="card"><h2>點字查詞</h2><p>點選字幕中的單字，查看語境詞義與句子解析。</p></article><article class="card"><h2>記住學過的內容</h2><p>收藏單字與句子，用間隔複習延續學習。</p></article></div><footer><a href="https://github.com/tzuweihou/cuetap-extension">GitHub</a><a href="https://portaly.cc/cuetap/support">支持 CueTap</a><a href="/VibeEnglish/">Vibe English 官網</a></footer></main></body></html>
+<!doctype html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<link rel="canonical" href="https://tzuweihou.github.io/CueTap/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CueTap｜看喜歡的影片，學想學的語言。</title>
+<meta name="description" content="在影片裡看雙語字幕、點字查詞，從原聲對話學習英文和日文。適用於 Chrome 和 Edge 的桌面擴充功能。">
+<link rel="icon" href="cuetap-icon.png">
+<script>
+  try {
+    if (localStorage.getItem('cuetap.appearance') === 'light') document.documentElement.dataset.theme = 'light';
+  } catch {}
+</script>
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="subs" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M6 11h2m3 0h7m-12 4h6m3 0h3"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M10 4c0 5.5 3 9 8 9-5 0-8 3-8 9 0-6-3-9-8-9 5 0 8-3.5 8-9ZM19 2v6m-3-3h6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q5-2 10 1 5-3 10-1V5Q16 3 12 6v14"/></symbol>
+</svg>
+<header><nav class="frame">
+<a class="brand" href="#top"><img src="cuetap-icon.png" alt="">CueTap</a>
+<div class="links"><a href="#features">功能介紹</a><a href="#install">安裝方式</a></div>
+<div class="tools">
+<button type="button" id="theme" title="切換至淺色模式" aria-label="切換至淺色模式">
+<svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14a9 9 0 0 1-10.9-11 9.1 9.1 0 1 0 10.9 11Z"/></svg>
+<svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+<a class="pill dark" href="https://github.com/tzuweihou/cuetap-extension/releases/latest">取得 CueTap <svg><use href="#out"/></svg></a>
+</div></nav></header>
+<main>
+<div class="halo">
+<section class="frame hero">
+<div class="intro">
+<p class="eyebrow"><svg><use href="#subs"/></svg>雙語字幕・瀏覽器擴充功能</p>
+<h1>看喜歡的影片，<br>學想學的<span>語言<svg viewBox="0 0 178 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14Q75 -2 173 8" /></svg></span>。</h1>
+<p class="summary">追劇看到生字，點一下字幕就能查。<br>想知道整句怎麼用，再打開 AI 解析。</p>
+<div class="actions"><a class="pill blue" href="#install">免費開始使用 <svg><use href="#arrow"/></svg></a><button id="try" type="button">試試點字查詞</button></div>
+<p class="support">適用於電腦版 Chrome 與 Microsoft Edge</p>
+</div>
+<div class="example" id="example">
+<div class="shot">
+<img class="actor" src="images/lookup.png" alt="電影對話場景，以下字幕可點選示範單字" fetchpriority="high">
+<div class="subtitles">
+<div class="line">I’m sorry, but if you can’t pay,<br>then I can’t schedule the <button id="word" aria-expanded="false" aria-controls="definition">appointment</button>.</div>
+<div class="translation">抱歉，如果您無法付款，我就無法安排預約。</div>
+</div>
+<div class="definition" id="definition" hidden><strong>appointment</strong><span>名詞</span><b>預約、約定</b></div>
+<div class="timeline" aria-hidden="true"><i></i></div>
+</div>
+<div class="caption"><span class="dot"></span>互動示範<span class="divide"></span><span id="tip" aria-live="polite">點選 appointment，查看詞義</span><button data-image="lookup" aria-label="查看點字查詞原圖"><svg><use href="#expand"/></svg></button></div>
+</div>
+</section></div>
+<section id="features" class="frame features">
+<p class="kicker">功能實覽</p>
+<h2>從一個字，讀懂一整句。</h2>
+<div class="gallery">
+<article>
+<button class="photo jp" data-image="japanese" aria-label="放大日文字幕畫面"><img src="images/japanese.png" alt="日文字幕搭配漢字讀音和繁中翻譯" loading="lazy"><i><svg><use href="#expand"/></svg></i></button>
+<h3><svg><use href="#subs"/></svg>日文漢字，標上讀音</h3>
+<p>聽到「美味しい」卻念不出來？看漢字上方的假名，再對照下方的繁中翻譯。</p>
+</article>
+<article>
+<button class="photo vocab" data-image="context" aria-label="放大語境查詞畫面"><img src="images/context.png" alt="feminine 的語境查詞面板" loading="lazy"><i><svg><use href="#expand"/></svg></i></button>
+<h3><svg><use href="#book"/></svg>看懂這裡的意思</h3>
+<p>點選 feminine，看看它和 energy 放在一起怎麼解讀。想留著複習，直接存成單字卡。</p>
+</article>
+<article>
+<button class="photo syntax" data-image="grammar" aria-label="放大句子精講畫面"><img src="images/grammar.png" alt="AI 句子精講與彩色底線" loading="lazy"><i><svg><use href="#expand"/></svg></i></button>
+<h3><svg><use href="#spark"/></svg>拆開一句口語對話</h3>
+<p>從 “Do you guys see…” 開始，跟著彩色底線看句子結構，再試試更隨性的說法。</p>
+</article>
+</div>
+</section>
+<section class="frame install" id="install">
+<div><p class="kicker">安裝方式</p><h2>在電腦上開始使用</h2>
+<div class="stores">
+<div class="store">
+<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#ea4335" d="M3 8.5A15 15 0 0 1 29 8.5H16a7.5 7.5 0 0 0-6.5 11.25Z"/><path fill="#fbbc04" d="M29 8.5A15 15 0 0 1 16 31l6.5-11.25A7.5 7.5 0 0 0 16 8.5Z"/><path fill="#34a853" d="M16 31A15 15 0 0 1 3 8.5l6.5 11.25a7.5 7.5 0 0 0 13 0Z"/><circle fill="#fff" cx="16" cy="16" r="7.5"/><circle fill="#4285f4" cx="16" cy="16" r="6"/></svg>
+<div>Chrome 線上應用程式商店</div><small lang="en">Coming Soon</small></div>
+<div class="store">
+<svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="edge" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#0965cc"/><stop offset=".5" stop-color="#05a6e7"/><stop offset="1" stop-color="#43d690"/></linearGradient></defs><path fill="#0967bd" d="M28.6 23.5A15 15 0 0 1 1 16C1 8 7 4 14 4c-8 4-9 13-3 18 5 4 12 4 17.6 1.5"/><path fill="#064c9c" d="M28.8 23c-9 4-19 .5-19-8.4 0-4.8 5-7.8 9.6-4.7-4-1-7.8 1.6-7.8 5 0 5.6 8 10.5 17.2 8.1"/><path fill="url(#edge)" d="M1 16C1 7.8 7.6 1 16 1c9.4 0 15 7.1 15 13.3 0 4-2.7 6.1-6.5 6.1H12c-2.3-2.4-2-5.2-.5-7.1 1.8 2.4 8.3 3.1 8.3-.5 0-3-3-5.3-7-5.3C6 7.5 1 14 2.6 22A15 15 0 0 1 1 16"/></svg>
+<div>Microsoft Edge 附加元件</div><small lang="en">Coming Soon</small></div>
+</div></div>
+<div class="manual"><h3>目前可從 GitHub 手動安裝</h3><ol>
+<li>在最新版本的 Assets 下，下載 <code>Source code (zip)</code>，解壓縮到固定資料夾。</li>
+<li>前往瀏覽器的擴充功能管理頁，開啟「開發人員模式」。</li>
+<li>選擇「載入未封裝項目」，開啟包含 <code>manifest.json</code> 的資料夾。</li>
+</ol>
+<a class="pill blue" href="https://github.com/tzuweihou/cuetap-extension/releases/latest">前往 GitHub 下載 <svg><use href="#out"/></svg></a></div>
+</section>
+</main>
+<footer class="frame">
+<a class="brand" href="#top"><img src="cuetap-icon.png" alt="">CueTap</a>
+<a href="https://github.com/tzuweihou/cuetap-extension/blob/main/PRIVACY_POLICY.md">隱私權政策</a>
+<a class="sponsor" href="https://portaly.cc/cuetap/support"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zm13 1h1.5a3 3 0 0 1 0 6H16M3 21h16M7 6c1-1-1-2 0-3m4 3c1-1-1-2 0-3m4 3c1-1-1-2 0-3"/></svg>請我喝杯咖啡</a>
+<a href="https://tzuweihou.github.io/VibeEnglish/">Vibe English ↗</a>
+</footer>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="bar"><strong id="viewer-title"></strong><button id="zoom">放大</button><button id="dismiss" aria-label="關閉"><svg><use href="#close"/></svg></button></div><div class="pan"><img alt=""></div><div class="controls"><button id="prev" aria-label="上一張"><svg><use href="#arrow"/></svg></button><span id="index" aria-live="polite"></span><button id="next" aria-label="下一張"><svg><use href="#arrow"/></svg></button></div></dialog>
+</body></html>
