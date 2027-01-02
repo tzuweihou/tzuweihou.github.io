@@ -1,0 +1,38 @@
+/* The panorama and its shadows share the entire hero canvas with the copy. */
+.hero-visual::after{display:none}
+.hero-visual picture{display:block}
+.hero-art{
+  mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent);
+  mask-composite:intersect;
+}
+@media(min-width:1001px){
+  .hero.wrap{
+    display:block;position:relative;isolation:isolate;
+    width:100%;max-width:1440px;margin:-112px auto 0;
+    padding:0 64px;height:auto;aspect-ratio:12 / 7;min-height:0;overflow:visible;
+  }
+  .hero-copy{position:relative;z-index:1;width:43%;padding:155px 0 0}
+  .hero h1{font-size:clamp(48px,4.4vw,64px);letter-spacing:-2px;margin-bottom:30px}
+  .hero .intro{font-size:20px;line-height:1.75;margin-bottom:28px}
+  .hero-actions{flex-wrap:nowrap;gap:12px}
+  .hero-actions .button{font-size:14px;padding:16px 20px;gap:16px}
+  .hero .small-note{margin-top:32px}
+  .hero-visual{
+    position:absolute;inset:0;z-index:0;width:100%;max-width:none;
+    height:100%;min-height:0;margin:0;display:block;isolation:auto;
+  }
+  .hero-art{
+    position:absolute;inset:auto 0 0 auto;width:116%;max-width:none;
+    height:auto;margin:0;object-fit:contain;object-position:center;
+    mix-blend-mode:multiply;
+  }
+  .hero-scribble{top:148px;right:34px;font-size:18px}
+}
+@media(min-width:1001px) and (max-width:1200px){
+  .hero.wrap{padding-inline:48px}
+  .hero-copy{width:45%;padding-top:140px}
+  .hero h1{font-size:48px}
+  .hero .intro{font-size:18px}
+  .hero-actions .button{font-size:12px;padding:14px 15px;gap:10px}
+  .hero-scribble{top:170px;right:24px;font-size:14px}
+}
