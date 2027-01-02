@@ -1,7 +1,7 @@
 {
   "name": "Vibe English",
   "short_name": "Vibe English",
-  "start_url": "/",
+  "start_url": "./",
   "display": "browser",
   "background_color": "#ffffff",
   "theme_color": "#123363",
